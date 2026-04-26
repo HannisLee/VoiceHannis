@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(npm run:*)",
+      "Bash(export RUSTUP_HOME=\"D:/Code/rustup\")",
+      "Bash(export CARGO_HOME=\"D:/Code/cargo\")",
+      "Bash(npx tauri:*)",
+      "Bash(cmd.exe //c \"set PATH=D:\\\\Code\\\\cargo\\\\bin;%PATH% && set RUSTUP_HOME=D:\\\\Code\\\\rustup && set CARGO_HOME=D:\\\\Code\\\\cargo && cd /d D:\\\\Dev\\\\VoiceHannis && npx tauri dev\")",
+      "Bash(cmd.exe //c \"set \"PATH=D:\\\\Code\\\\cargo\\\\bin)",
+      "Bash(%PATH%\" && set \"RUSTUP_HOME=D:\\\\Code\\\\rustup\" && set \"CARGO_HOME=D:\\\\Code\\\\cargo\" && cd /d D:\\\\Dev\\\\VoiceHannis && npx tauri dev\")",
+      "Bash(cmd.exe //c \"D:\\\\Dev\\\\VoiceHannis\\\\dev.bat\")",
+      "mcp__zread__get_repo_structure",
+      "Read(//mnt/d/Dev/**)",
+      "Bash(grep -E '\\\\.\\(rs|ts|tsx|js|json|toml\\)$|^src/|^src-tauri/')",
+      "Bash(grep -E '\\\\.\\(rs|ts|tsx|js|json|toml|html|css|md\\)$')",
+      "mcp__zread__search_doc",
+      "WebSearch"
+    ]
+  }
+}
